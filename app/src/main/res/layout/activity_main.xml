@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="?android:attr/windowBackground">
+
+    <!-- Titre de l'application -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="30dp">
+        
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Convertisseur de Devises"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="?android:attr/textColorPrimary"
+            android:gravity="center"/>
+        
+        <Button
+            android:id="@+id/buttonToggleTheme"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="🌙"
+            android:textSize="20sp"
+            android:backgroundTint="#34495E"/>
+    </LinearLayout>
+
+    <!-- Montant à convertir -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Montant à convertir :"
+        android:textSize="16sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/editTextMontant"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Entrez le montant"
+        android:inputType="numberDecimal"
+        android:padding="12dp"
+        android:textSize="18sp"
+        android:textColor="?android:attr/textColorPrimary"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Devise source -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="De (devise source) :"
+        android:textSize="16sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerDeviseSource"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Devise cible -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vers (devise cible) :"
+        android:textSize="16sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="8dp"/>
+
+    <Spinner
+        android:id="@+id/spinnerDeviseCible"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:padding="12dp"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Bouton Convertir -->
+    <Button
+        android:id="@+id/buttonConvertir"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="CONVERTIR"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="#3498DB"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Résultat -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Résultat :"
+        android:textSize="16sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/textViewResultat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="-- --"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#27AE60"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <!-- Indicateur de chargement -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:visibility="gone"/>
+
+    <!-- Message de statut -->
+    <TextView
+        android:id="@+id/textViewStatut"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Connexion à l'API..."
+        android:textSize="12sp"
+        android:textColor="#7F8C8D"
+        android:gravity="center"
+        android:layout_marginTop="10dp"
+        android:visibility="gone"/>
+
+</LinearLayout>

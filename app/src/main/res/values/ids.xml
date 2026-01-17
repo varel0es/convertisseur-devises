@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="editTextMontant" type="id" />
+    <item name="spinnerDeviseSource" type="id" />
+    <item name="spinnerDeviseCible" type="id" />
+    <item name="buttonConvertir" type="id" />
+    <item name="textViewResultat" type="id" />
+</resources>

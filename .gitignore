@@ -1,0 +1,20 @@
+#Build files
+*.iml
+.gradle
+/local.properties
+/.idea/workspace.xml
+/.idea/task.xml
+/.idea/libraries
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+#Gradle
+/app/build/
+build/
+#Android Studio
+*.iml
+.idea/
+.gradle/
+local.properties

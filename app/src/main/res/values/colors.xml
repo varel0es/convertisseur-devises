@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs mode clair -->
+    <color name="colorPrimary">#3498DB</color>
+    <color name="colorPrimaryDark">#2980B9</color>
+    <color name="colorAccent">#27AE60</color>
+
+    <color name="background_light">#F5F5F5</color>
+    <color name="text_primary_light">#2C3E50</color>
+    <color name="text_secondary_light">#7F8C8D</color>
+    <color name="card_background_light">#FFFFFF</color>
+
+    <!-- Couleurs mode sombre -->
+    <color name="background_dark">#121212</color>
+    <color name="text_primary_dark">#ECEFF1</color>
+    <color name="text_secondary_dark">#B0BEC5</color>
+    <color name="card_background_dark">#1E1E1E</color>
+</resources>
