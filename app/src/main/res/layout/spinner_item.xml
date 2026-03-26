@@ -3,21 +3,26 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="horizontal"
-    android:padding="8dp"
-    android:gravity="center_vertical">
+    android:padding="16dp"
+    android:minHeight="56dp"
+    android:gravity="center_vertical"
+    android:background="?android:attr/selectableItemBackground">
 
     <ImageView
         android:id="@+id/imageViewDrapeau"
-        android:layout_width="32dp"
-        android:layout_height="24dp"
-        android:layout_marginEnd="12dp"
+        android:layout_width="36dp"
+        android:layout_height="27dp"
+        android:layout_marginEnd="16dp"
         android:scaleType="fitXY"/>
 
     <TextView
         android:id="@+id/textViewDevise"
-        android:layout_width="match_parent"
+        android:layout_width="0dp"
+        android:layout_weight="1"
         android:layout_height="wrap_content"
         android:textSize="16sp"
-        android:textColor="#2C3E50"/>
+        android:maxLines="2"
+        android:ellipsize="none"
+        android:textColor="?android:attr/textColorPrimary"/>
 
 </LinearLayout>

@@ -65,8 +65,11 @@
     <Spinner
         android:id="@+id/spinnerDeviseSource"
         android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:padding="12dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:background="@android:color/white"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
         android:layout_marginBottom="20dp"/>
 
     <!-- Devise cible -->
@@ -81,8 +84,11 @@
     <Spinner
         android:id="@+id/spinnerDeviseCible"
         android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:padding="12dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:background="@android:color/white"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
         android:layout_marginBottom="30dp"/>
 
     <!-- Bouton Convertir -->
@@ -115,7 +121,10 @@
         android:textStyle="bold"
         android:textColor="#27AE60"
         android:gravity="center"
-        android:padding="20dp"/>
+        android:background="@android:color/white"
+        android:padding="20dp"
+        android:minHeight="80dp"
+        android:layout_marginBottom="10dp"/>
 
     <!-- Indicateur de chargement -->
     <ProgressBar
